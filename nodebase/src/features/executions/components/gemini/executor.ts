@@ -103,7 +103,7 @@ export const geminiExecutor: NodeExecutor<geminiData> = async ({
             'gemini-generate-text',
             generateText,
             {
-                model: google('gemini-2.0-flash'),
+                model: google('gemini-3.5-flash-lite'),
                 system: systemPrompt,
                 prompt: userPrompt,
                 experimental_telemetry: {
