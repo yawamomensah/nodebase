@@ -46,7 +46,7 @@ export const GeminiNode = memo((props: NodeProps<GeminiNodeType>) => {
     };
     
     const nodeData = props.data;
-    const description = nodeData?.userPrompt ? `gemini-2.0-flash: ${nodeData.userPrompt.slice(0, 50)}...` : 'Not configured';
+    const description = nodeData?.userPrompt ? `gemini-3.5-flash-lite: ${nodeData.userPrompt.slice(0, 50)}...` : 'Not configured';
     
 
     return (
